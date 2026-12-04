@@ -7,7 +7,7 @@ function App() {
     const [todos, setTodos] = useState([]);
 
     useEffect(() => {
-        axios.get('http://localhost:8000/api/todos/') //backend URL
+        axios.get('https://todo-backend-t2mx.onrender.com/api/todos/') //backend URL
             .then(res => setTodos(res.data));
     }, []);
 
